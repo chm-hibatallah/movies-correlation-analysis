@@ -21,9 +21,8 @@ movies-correlation-analysis/
 │   ├── raw/                    # Original datasets
 │   └── processed/              # Cleaned and processed datasets
 ├── notebooks/
-│   ├── 01_data_exploration.ipynb          # Exploratory data analysis
-│   ├── 02_correlation_analysis.ipynb      # Correlation analysis
-│   └── movies_correlation_project_ORIGINAL.ipynb  # Original notebook
+
+│   └── movies_correlation_project_.ipynb  # Original notebook
 ├── src/
 │   ├── __init__.py
 │   ├── data_processing.py      # Data loading and cleaning functions
@@ -91,9 +90,7 @@ This will:
 jupyter notebook
 ```
 
-Then open:
-- `notebooks/01_data_exploration.ipynb` for exploratory analysis
-- `notebooks/02_correlation_analysis.ipynb` for correlation analysis
+
 
 #### Option 3: Use Individual Modules
 ```python
