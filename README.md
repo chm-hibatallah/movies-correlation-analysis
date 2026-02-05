@@ -18,7 +18,7 @@ This project analyzes movie data to identify which features have the strongest c
 ```
 movies-correlation-analysis/
 ├── data/
-│   ├── raw/                    # Original datasets (add your movies.csv here)
+│   ├── raw/                    # Original datasets
 │   └── processed/              # Cleaned and processed datasets
 ├── notebooks/
 │   ├── 01_data_exploration.ipynb          # Exploratory data analysis
@@ -71,9 +71,6 @@ movies-correlation-analysis/
    pip install -r requirements.txt
    ```
 
-4. **Add your data:**
-   - Place your movies dataset (CSV file) in the `data/raw/` folder
-   - Name it `movies.csv` or update the path in `main.py`
 
 ### Running the Analysis
 
@@ -231,18 +228,9 @@ Functions for feature creation:
 - `movies_cleaned.csv` - Cleaned dataset
 - `movies_featured.csv` - Dataset with engineered features
 
-## 🤝 Contributing
 
-Contributions are welcome! Please feel free to:
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
 
-## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
 
 ## 👤 Author
 
@@ -251,15 +239,5 @@ This project is open source and available under the [MIT License](LICENSE).
 - GitHub: [@chm-hibatallah](https://github.com/chm-hibatallah)
 - Repository: [movies-correlation-analysis](https://github.com/chm-hibatallah/movies-correlation-analysis)
 
-## 🙏 Acknowledgments
 
-- Dataset source: [Add your data source here]
-- Inspired by data analysis best practices in the data science community
 
-## 📞 Contact
-
-For questions or feedback, please open an issue on GitHub.
-
----
-
-**Note**: Make sure to add your movie dataset to `data/raw/movies.csv` before running the analysis!

@@ -60,11 +60,11 @@ def main():
     print("STEP 1: LOADING DATA")
     print("-" * 80)
     
-    # Update this path to your actual data file
+    
     data_path = 'data/raw/movies.csv'
     
     if not os.path.exists(data_path):
-        print(f"\n❌ ERROR: Data file not found at {data_path}")
+        print(f"\n ERROR: Data file not found at {data_path}")
         print("\nPlease:")
         print("1. Add your movies CSV file to the 'data/raw/' folder")
         print("2. Update the 'data_path' variable in this script if needed")
@@ -76,7 +76,7 @@ def main():
     if df is None:
         return
     
-    print(f"\n✓ Data loaded: {df.shape[0]} rows, {df.shape[1]} columns")
+    print(f"\n Data loaded: {df.shape[0]} rows, {df.shape[1]} columns")
     print(f"Columns: {list(df.columns)}")
     
     # ============================================================================
@@ -98,7 +98,7 @@ def main():
     print("\nRemoving duplicates...")
     df_clean = remove_duplicates(df_clean)
     
-    print(f"\n✓ Data cleaning complete: {df_clean.shape[0]} rows remaining")
+    print(f"\n Data cleaning complete: {df_clean.shape[0]} rows remaining")
     
     # Save cleaned data
     save_processed_data(df_clean, 'data/processed/movies_cleaned.csv')
@@ -112,7 +112,7 @@ def main():
     
     df_featured = apply_all_transformations(df_clean)
     
-    print(f"\n✓ Feature engineering complete")
+    print(f"\n Feature engineering complete")
     print(f"New columns: {[col for col in df_featured.columns if col not in df_clean.columns]}")
     
     # Save featured data
@@ -171,7 +171,7 @@ def main():
             save_path='outputs/figures/04_top_companies.png'
         )
     
-    print("\n✓ Exploratory visualizations complete")
+    print("\n Exploratory visualizations complete")
     
     # ============================================================================
     # STEP 5: CORRELATION ANALYSIS (NUMERIC ONLY)
@@ -200,7 +200,7 @@ def main():
         save_path='outputs/figures/05_correlation_heatmap_numeric.png'
     )
     
-    print("\n✓ Numeric correlation analysis complete")
+    print("\n Numeric correlation analysis complete")
     
     # ============================================================================
     # STEP 6: CORRELATION ANALYSIS (ALL FEATURES - NUMERIZED)
@@ -244,7 +244,7 @@ def main():
         })
         gross_corr_df.to_csv('outputs/results/gross_correlations.csv', index=False)
     
-    print("\n✓ Full correlation analysis complete")
+    print("\n Full correlation analysis complete")
     
     # ============================================================================
     # STEP 7: COMPANY ANALYSIS
@@ -258,13 +258,13 @@ def main():
         
         # Save company statistics
         company_stats.to_csv('outputs/results/company_statistics.csv')
-        print("\n✓ Company statistics saved to outputs/results/company_statistics.csv")
+        print("\n Company statistics saved to outputs/results/company_statistics.csv")
     
     # ============================================================================
     # FINAL SUMMARY
     # ============================================================================
     print("\n" + "=" * 80)
-    print("ANALYSIS COMPLETE! 🎉")
+    print("ANALYSIS COMPLETE! ")
     print("=" * 80)
     
     print("\nKey Findings:")
